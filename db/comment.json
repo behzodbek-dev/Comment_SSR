@@ -1,0 +1,20 @@
+[
+    {
+        "message": "salom",
+        "id": 1,
+        "user_id": 1,
+        "date": 1760075051911
+    },
+    {
+        "message": "hayr",
+        "id": 2,
+        "user_id": 1,
+        "date": 1760075055940
+    },
+    {
+        "message": "yahshimisilar",
+        "id": 3,
+        "user_id": 2,
+        "date": 1760075082377
+    }
+]

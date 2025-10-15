@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Chat Comments Section</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="p-4 bg-gray-50">
+    <div class="max-w-xl mx-auto">
+
+        <template class="js-comment-temp">
+            <div class="comment bg-gray-100 p-3 rounded-lg shadow-sm">
+                <div class="js-com-mes text-base mb-1">Hello! This is a sample comment from another user.</div>
+                <div class="js-com-data text-gray-600 text-xs">Posted on: 2023-10-15 10:30 AM</div>
+            </div>
+        </template>
+
+        <div id="comments" class="js-comments-box h-96 overflow-y-auto border border-gray-300 p-5 rounded-lg bg-white mb-4 space-y-4"></div>
+
+        <form id="commentForm" class="js-comment-form flex">
+            <input type="text" id="messageInput" class="js-com-inp flex-1 p-3 border border-gray-300 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Enter your comment..." maxlength="500">
+            <button id="addButton" class="js-com-btn px-6 py-3 bg-blue-500 text-white rounded-r-lg hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500">Send</button>
+        </form>
+    </div>
+
+
+    <script src="/chat.js"></script>
+</body>
+</html>
